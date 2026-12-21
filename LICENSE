@@ -1,0 +1,42 @@
+All Rights Reserved
+SPDX-License-Identifier: LicenseRef-All-Rights-Reserved
+
+Copyright (c) 2023-2026 lWonJunl. All rights reserved.
+
+The original source code, documents, notes, data, and configuration authored
+by the copyright holder in this repository (the "Work") may not be copied,
+modified, distributed, published, or used commercially without the prior
+written permission of the copyright holder. The Work may not be used to train,
+fine-tune, or evaluate machine-learning models, to build datasets, or for
+text and data mining.
+
+1. THIRD-PARTY MATERIALS.
+   Course materials, textbooks, problem sets, institutional materials, and
+   third-party libraries, fonts, and assets are not covered by this notice and
+   remain subject to their owners' terms. Their presence in this repository
+   does not grant any right to use them.
+
+2. NO IMPLIED LICENSE.
+   If this repository is accidentally made public or otherwise exposed, that
+   exposure grants no license of any kind. Except for viewing and forking as
+   permitted by the hosting platform's terms of service, no rights are granted.
+
+3. DISCLAIMER.
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+   DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE WORK.
+
+4. PROJECT-SPECIFIC TERMS.
+   (a) Program materials. Textbooks, slides, worksheets, problems, and
+       software supplied by the Busan Gifted Computer Education Center,
+       the Busan Metropolitan Office of Education, their instructors, or
+       third-party vendors belong to their owners and are not part of
+       the Work. Problem statements on CodeUp belong to its operator
+       and problem authors. The Work covers only the author's own
+       solutions, programs, write-ups, and project results.
+   (b) Third-party libraries. Libraries imported by the programs here
+       (such as PySimpleGUI and turtle) are not included and remain
+       under their own licenses.
+   (c) Original authorship. The programs and write-ups recorded here
+       are the author's own. No right is granted to submit or present
+       them as the work of anyone else.
